@@ -1,8 +1,8 @@
 
 <div align="center">
 
-<img src="./coding-boy-small.gif" width="300" alt="Animated boy coding on a laptop"/>
-# 👋 Hi, I'm Aimal Khan
+
+👋 Hi, I'm Aimal Khan
 
 ### Edge AI Engineer | Computer Systems Engineering Student
 
